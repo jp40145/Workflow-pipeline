@@ -1,0 +1,10 @@
+Atividade 
+
+Workflow (fluxo de trabalho): é o passo a passo de uma tarefa ou processo, mostrando o que deve ser feito e em qual ordem.
+Exemplo: receber pedido → separar produto → embalar → enviar.
+Pipeline (linha de produção/processamento): é uma sequência de etapas em que o trabalho passa por diferentes fases, geralmente podendo haver várias tarefas em fases diferentes ao mesmo tempo.
+Exemplo: código escrito → testes → compilação → publicação.
+
+
+Workflow = organiza o processo.
+Pipeline = faz o trabalho passar por etapas de processamento.
